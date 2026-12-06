@@ -23,4 +23,4 @@
 
 ## 作者
 
-Xiang Yuan — X: [@skyxxzam](https://x.com/skyxxzam) — skyxxzam@gmail.com
+Terry — X: [@skyxxzam](https://x.com/skyxxzam) — skyxxzam@gmail.com
